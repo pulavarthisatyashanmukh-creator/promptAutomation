@@ -1,7 +1,7 @@
 # Q-AIRA — Quantum-Aware Intelligent Risk Analyzer
 
 > **SelfAttention.in Prompt Automation Challenge @ ANITS**  
-> Repository: [https://github.com/Arshad786-king/promptautomation](https://github.com/Arshad786-king/promptautomation)  
+> Repository: [https://github.com/pulavarthisatyashanmukh-creator/promptAutomation.git](https://github.com/pulavarthisatyashanmukh-creator/promptAutomation.git)  
 > Target Submission: 4 December 2026
 
 ---
@@ -113,7 +113,7 @@ Q-AIRA coordinates **seven specialized agent classes** under a central `Orchestr
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/Arshad786-king/promptautomation.git
+git clone https://github.com/pulavarthisatyashanmukh-creator/promptAutomation.git
 cd promptautomation
 
 # 2. Create and activate a virtual environment (Windows PowerShell)
@@ -234,7 +234,7 @@ Screenshots directory: `docs/screenshots/`
 
 ## 16. Repository & Additional Documentation
 
-- **GitHub Repository:** [https://github.com/Arshad786-king/promptautomation](https://github.com/Arshad786-king/promptautomation)
+- **GitHub Repository:** [https://github.com/pulavarthisatyashanmukh-creator/promptAutomation.git](https://github.com/pulavarthisatyashanmukh-creator/promptAutomation.git)
 - **Audit Report:** [docs/FINAL_CODE_AUDIT.md](docs/FINAL_CODE_AUDIT.md)
 - **Implementation Report:** [docs/FINAL_IMPLEMENTATION_REPORT.md](docs/FINAL_IMPLEMENTATION_REPORT.md)
 - **Architecture:** [docs/architecture.md](docs/architecture.md)
